@@ -14,3 +14,7 @@ regroupés dans un unique boitier. Fonctionnellement, le processeur est la parti
 ## Stack en assembleur:
 
 instruction push et pop permette d'empiler ou de depiler des data de la pile/stack.
+La stack empile ses elements vers le bas (pile inversee).
+Le dernier aura donc l adresse la plus petite.
+
+
