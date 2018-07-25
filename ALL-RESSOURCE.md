@@ -1,1 +1,6 @@
-Welcome to the ASM_N00B_TO_PR0 wiki!
+Les differents registre:
+
+C'est quoi?
+Case memoire se situant dans le processeur
+
+Processeur(CPU/UCT)? unite centrale de traitement
