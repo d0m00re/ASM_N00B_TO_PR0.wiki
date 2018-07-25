@@ -20,12 +20,19 @@ Le dernier aura donc l adresse la plus petite.
 ### Struture de la stack:
 0xFFFFFFFF
   MAPPING DU NOYAU
+
   PILE
+
    |
+
    v
+
   LIBRAIRIES
+
    ^
+
    |
+
   Tas
 
   Bss
@@ -37,3 +44,7 @@ Le dernier aura donc l adresse la plus petite.
   Espace Reserve
 
 0x0000000
+
+
+Stackframe: 
+ lors de l’appel d’une fonction, toutes les données nécessaires pour l’exécution de la fonction, ainsi que pour le retour à l’état initial sont empilées. Une fois la fonction terminée, il faut donc retourner à la ligne suivant son appel, et ceci se fait en dépilant tout ce qui a été précédemment empilé, laissant intact le reste de la pile et les autres éventuelles stack frames.
