@@ -4,4 +4,8 @@ Une pile c'est quoi(LIFO : lastin, first out)? https://fr.wikipedia.org/wiki/Pil
 
 Les microprocesseur gere nativement la pile
 
+## Microprocesseur : 
+
+```
 "Un microprocesseur" est un processeur dont tous les composants ont été suffisamment miniaturisés pour être regroupés dans un unique boitier. Fonctionnellement, le processeur est la partie d’un ordinateur qui exécute les instructions et traite les données des programmes.
+```
