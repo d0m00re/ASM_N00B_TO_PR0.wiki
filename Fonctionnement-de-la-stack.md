@@ -11,3 +11,6 @@ Les microprocesseur gere nativement la pile
 regroupés dans un unique boitier. Fonctionnellement, le processeur est la partie d’un ordinateur qui exécute les instructions et traite les données des programmes.
 ```
 
+## Stack en assembleur:
+
+instruction push et pop permette d'empiler ou de depiler des data de la pile/stack.
