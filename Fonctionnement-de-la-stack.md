@@ -1,0 +1,7 @@
+Une pile c'est quoi(LIFO : lastin, first out)? https://fr.wikipedia.org/wiki/Pile_(informatique)
+
+* structure de donnee, premier element arriver, premier sorti
+
+Les microprocesseur gere nativement la pile
+
+"Un microprocesseur" est un processeur dont tous les composants ont été suffisamment miniaturisés pour être regroupés dans un unique boitier. Fonctionnellement, le processeur est la partie d’un ordinateur qui exécute les instructions et traite les données des programmes.
