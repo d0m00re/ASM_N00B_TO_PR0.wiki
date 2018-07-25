@@ -1,0 +1,1 @@
+ftp://ftp.gnu.org/old-gnu/Manuals/gdb/html_node/gdb_56.html
