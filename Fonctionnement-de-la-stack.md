@@ -17,4 +17,23 @@ instruction push et pop permette d'empiler ou de depiler des data de la pile/sta
 La stack empile ses elements vers le bas (pile inversee).
 Le dernier aura donc l adresse la plus petite.
 
+### Struture de la stack:
+0xFFFFFFFF
+  MAPPING DU NOYAU
+  PILE
+   |
+   v
+  LIBRAIRIES
+   ^
+   |
+  Tas
 
+  Bss
+
+  Donnees
+
+  Texte
+
+  Espace Reserve
+
+0x0000000
