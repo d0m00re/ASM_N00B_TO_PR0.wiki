@@ -6,6 +6,15 @@ debut de synthese:
 
 ## synthaxe:
 
-intel : utilisé sous windows generalement
+Structure commune:
 
+OPERATION [ARG1 [, ARG2]]
+
+intel : utilisé sous windows generalement
 AT&T : utilisé sous Unix generalement
+
+## ordre des parametre:
+
+intel : mov eax, 42
+
+AT&T : mov $42, %eax
