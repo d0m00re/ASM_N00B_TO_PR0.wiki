@@ -31,3 +31,12 @@ b *0x565555d0 ou r *main
 Placer un breakpoint sur la fonction qui crash ici strcpy
 
 b *0x565555ec
+
+
+--
+
+dumpargs : permet de connaitre les arguments d une fonction.
+
+https://www.youtube.com/watch?v=V7Gdc32XRhA
+
+
