@@ -23,3 +23,11 @@ gdb bof
 r $(perl -e 'print "A"*100') // permet d automatiser le processus de la generation de la chaine
 
 GDB indique l adresse invalide.
+
+Placer une breakpoint au niveau d epb(prologu)
+
+b *0x565555d0 ou r *main
+
+Placer un breakpoint sur la fonction qui crash ici strcpy
+
+b *0x565555ec
