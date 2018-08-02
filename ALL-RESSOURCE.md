@@ -10,3 +10,5 @@ https://beta.hackndo.com/assembleur-notions-de-base/
 Explication de l utilisation des parentheses:
 
 https://stackoverflow.com/questions/12978048/mov-eax-esp
+
+https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm
