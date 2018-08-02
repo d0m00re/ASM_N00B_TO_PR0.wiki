@@ -12,3 +12,5 @@ Explication de l utilisation des parentheses:
 https://stackoverflow.com/questions/12978048/mov-eax-esp
 
 https://www.tutorialspoint.com/assembly_programming/assembly_registers.htm
+
+http://faculty.salina.k-state.edu/tim/ossg/Introduction/sys_calls.html
