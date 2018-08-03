@@ -1,4 +1,9 @@
-Skip to content
+This copies the value in %eax into %esp.
+
+mov %eax,%esp
+This copies the value from %eax to the location in memory that %esp points to.
+
+mov %eax,(%esp)
  
 Search or jump to…
 
