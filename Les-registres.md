@@ -1,5 +1,6 @@
-ESP : 
+ESP : contient le deplacement pour retrouver le haut de la pile
 
+EBP : sert à pointer sur une donnée dans la pile
 
 EAX/RAX : accumulateur | utilise pour les operations arithmetique
 
