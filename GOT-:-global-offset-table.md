@@ -3,6 +3,7 @@ GOT : table d'addresse stocker dans la section data
 Celle ci permet de faire le lien vers l'emplacement réel d'une fonction(printf):
 
 Région mappées dans l'espace mémoire de l’exécutable:
+```
 (gdb) info files
 
 0x080482e4 - 0x08048314 is .init
@@ -21,4 +22,4 @@ Région mappées dans l'espace mémoire de l’exécutable:
 0x08049688 - 0x0804968c is .bss
 
 0x08049818 - 0x08049840 is .got.plt : contient les fonction systèmes
-
+```
