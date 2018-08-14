@@ -19,7 +19,7 @@ Sign out
  Code  Issues 0  Pull requests 0  Projects 0  Wiki  Insights  Settings
 Branch: master Find file Copy path libft_asm/synth/synth_asm
 b1d3097  on 24 May
- Alexis HELSON [+] update
+
 0 contributors
 RawBlameHistory    
 132 lines (103 sloc)  3.39 KB
