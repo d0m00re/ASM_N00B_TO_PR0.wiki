@@ -23,3 +23,5 @@ Région mappées dans l'espace mémoire de l’exécutable:
 
 0x08049818 - 0x08049840 is .got.plt : contient les fonction systèmes
 ```
+
+https://www.segmentationfault.fr/linux/role-plt-got-ld-so/
