@@ -7,3 +7,5 @@ Declarer une variable dans la heap:
 test = (char *) malloc(10);
 
 strcpy(test, "coucou");
+
+(gdb) x/10s *((char **)environ) - 0x10
