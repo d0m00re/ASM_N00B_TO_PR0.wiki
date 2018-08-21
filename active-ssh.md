@@ -1,1 +1,1 @@
-sudo sysyemctl start ssh
+sudo systemctl start ssh
