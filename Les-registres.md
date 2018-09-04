@@ -8,7 +8,7 @@ ECX : compteur | utilise notament pour les boucles(res)
 
 EDX : données | operation arithmetique, operation entree/sortie
 
-**** Registre d'offset:**
+** Registre d'offset:**
 
 ESI : source index | utilisé pour les opérations sur les chaines de caracteres
 
@@ -20,7 +20,7 @@ EIP : instruction pointer | non modif dirrectement | pointe vers la prochaine op
 
 ESP : stack pointer | pointe vers le dernier element depose sur la pile
 
-Registre de drapeau:
+**Registre de drapeau:**
 
 cf : carry flag | 0
 
@@ -37,3 +37,5 @@ if | interruption flag | 9
 df | direction flag | 10
 
 of | overflow flag | 11
+
+http://www.esaracco.fr/documentation/assembly/assembly/le-registre-des-drapeaux.html
