@@ -7,3 +7,4 @@ REP : repeat
 REPE : repeat while equal
 REPNE : repeat while not equal
 ```
+stos/stosb/stosw/stosd : store byte/work/doubleword from the AL, Ax or EAX register
